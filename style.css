@@ -1,0 +1,43 @@
+/*IMPORTANTANDO FONTE DO GOOGLE USAMOS O IMPORT SEMPRE NAS PRIMEIRAS LINHAS PARA NÃO PERDER O CÓDIGO A VISTA*/
+/*fonte do GOOGLE*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Play:wght@400;700&family=Playwrite+NO:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.cdnfonts.com/css/the-mighty-avengers'); /*fonte do The Mighty Avengers*/
+
+@import url('https://fonts.cdnfonts.com/css/batman');  /*fonte do Batman*/
+/*RESET BÁSICO*/
+*{
+    box-sizing: border-box; /*ATIVAR O BOX MODEL model = modelo de caixa*/
+    margin: 0%; /* serve para zerar espaçamento entre os elementos da página */
+    padding: 0%; /*Espaçamento interno */
+}
+
+h1{
+    font-family: "Playwrite NO", cursive;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;/*alterar o tipo da fonte*/
+  font-size: 60px;
+    
+}
+p {
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+    /* font-weight:lighter; deixa a fonte mais fina */
+    /* font-weight:bold; deixa a fonte em negrito */
+}
+
+h2 {
+    text-align: center;
+    font-size: 50px;
+    font-weight: 100;
+    font-family: 'The Mighty Avengers', sans-serif;
+}
+
+.batman-fonte{
+    font-family: 'BATMAN', sans-serif;
+}

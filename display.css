@@ -1,0 +1,30 @@
+/*RESET BÁSICO*/
+*{
+    box-sizing: border-box; /*ATIVAR O BOX MODEL model = modelo de caixa*/
+    margin: 0%; /* serve para zerar espaçamento entre os elementos da página */
+    padding: 0%; /*Espaçamento interno */
+}
+
+.musicas{
+    margin-top: 20px;
+
+
+}
+
+.card img{
+   margin-top:10px ;
+   border-radius: 20px;
+   display: inline-block;
+    width: 200px;
+    
+
+  
+}
+
+.card{
+    text-align: center;
+    width: 500px;
+    display: inline-block;
+    
+}
+
